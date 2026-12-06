@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "emanuele-galeotti-web"
+  },
+  "targets": {
+    "emanuele-galeotti-web": {
+      "hosting": {
+        "angular": ["emanuele-galeotti-angular"]
+      }
+    }
+  }
+}

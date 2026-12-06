@@ -5,6 +5,7 @@
     "ng": "ng",
     "start": "ng serve ngu-kitchen-sink",
     "build": "ng build ngu-kitchen-sink",
+    "deploy": "npm run build && npx firebase-tools deploy --only hosting:angular",
     "watch": "ng build ngu-kitchen-sink --watch --configuration development",
     "test": "ng test",
     "build:root": "ng build root --configuration development",
